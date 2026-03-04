@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+ENV/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+output/
+*.pdf
+*.xlsx
+*.log
+.env
+.env.local

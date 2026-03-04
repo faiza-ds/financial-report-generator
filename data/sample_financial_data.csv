@@ -1,0 +1,25 @@
+Date,Category,Amount,Type,Description
+2024-01-05,Revenue,15000,Income,Q1 Client Project A
+2024-01-12,Revenue,8500,Income,Monthly Subscription Services
+2024-01-18,Expense,-2300,Cost,Office Rent
+2024-01-25,Expense,-850,Cost,Software Licenses
+2024-02-02,Revenue,12000,Income,Q1 Client Project B
+2024-02-08,Expense,-1500,Cost,Employee Salaries
+2024-02-15,Revenue,9200,Income,Consulting Services
+2024-02-22,Expense,-650,Cost,Utilities
+2024-03-01,Revenue,18500,Income,Q1 Client Project C
+2024-03-10,Expense,-2100,Cost,Marketing Campaign
+2024-03-15,Revenue,7800,Income,Training Services
+2024-03-28,Expense,-900,Cost,Equipment Purchase
+2024-04-05,Revenue,14300,Income,Q2 Client Project A
+2024-04-12,Revenue,10200,Income,Monthly Subscription Services
+2024-04-20,Expense,-2400,Cost,Office Rent
+2024-04-25,Expense,-1200,Cost,Professional Development
+2024-05-03,Revenue,16800,Income,Q2 Client Project B
+2024-05-10,Expense,-1600,Cost,Employee Salaries
+2024-05-18,Revenue,8900,Income,Consulting Services
+2024-05-25,Expense,-750,Cost,Utilities
+2024-06-02,Revenue,19200,Income,Q2 Client Project C
+2024-06-15,Expense,-2200,Cost,Marketing Campaign
+2024-06-22,Revenue,6500,Income,Training Services
+2024-06-30,Expense,-850,Cost,Office Supplies
